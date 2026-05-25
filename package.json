@@ -1,0 +1,28 @@
+{
+  "name": "queue-demo",
+  "version": "1.0.0",
+  "description": "An interactive RabbitMQ learning dashboard and demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.4",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "rabbitmq",
+    "amqp",
+    "visualization",
+    "queue",
+    "learning",
+    "websockets"
+  ],
+  "author": "Antigravity",
+  "license": "ISC"
+}
